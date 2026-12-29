@@ -170,7 +170,7 @@
     "require-directory": "^2.1.1",
     "rimraf": "^3.0.2",
     "safe-buffer": "^5.1.2",
-    "semver": "^6.3.0",
+    "semver": "^6.3.2",
     "resolve-from": "^5.0.0",
     "shebang-command": "^2.0.0",
     "shebang-regex": "^3.0.0",
